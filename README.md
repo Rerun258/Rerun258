@@ -1,56 +1,46 @@
-# 💻 McClain — Software Engineer & Full‑Stack Developer
+# McClain Lindsay
 
-I build practical, scalable software — from **web apps** to **mobile applications** — with a focus on clean architecture, cloud‑ready design, and real‑world usability. I love solving problems with code, learning new technologies fast, and delivering polished experiences end‑to‑end.
+**Software engineer.** B.S. in Software Engineering from BYU–Idaho. I build web apps, mobile apps and systems code, and I'm looking for application and full-stack development roles.
 
----
-
-## 🚀 What I Do
-
-### **Full‑Stack Web Development**
-- Modern, responsive front‑end development  
-- JavaScript, HTML, CSS, React/Next.js (learning)
-
-### **Mobile & Cross‑Platform App Development**
-- **.NET MAUI** (Android)  
-- Cross‑platform UI development  
-- API‑driven mobile workflows  
-- Experience building production apps for real clients  
-
-### **Systems & Application Programming**
-- **C++** for performance‑focused logic  
-- **Python** for automation, scripting, and AI integrations  
-- **C#** for enterprise‑grade application development  
-
-### **Cloud & Serverless Architecture**
-- AWS Lambda, API Gateway, DynamoDB, S3  
-- Serverless workflows for mobile apps  
-- Authentication, data storage, and event‑driven design  
+[Portfolio](https://rerun258.github.io/McClainLindsay/) · [LinkedIn](https://www.linkedin.com/in/mcclain-lindsay) · [Email](mailto:mj.lindsay@live.com)
 
 ---
 
-## 🛠️ Tech Stack
+## What I'm working on
 
-### **Languages**
-- C# • C++ • Python • JavaScript • SQL • HTML/CSS
+- **Telemetry packet parser** in C++: a validator for binary telemetry frames (sync word, source ID, CRC-16, state-machine parser).
+- **Receipt Tracker**: adding Amazon S3 cloud backup to my .NET MAUI receipt-scanning app.
+- **My portfolio site**: a Next.js and Tailwind site deployed to GitHub Pages with GitHub Actions.
 
-### **Frameworks & Tools**
-- .NET MAUI  
-- AWS Serverless (Lambda, DynamoDB, API Gateway, S3)  
-- Git & GitHub  
-- VS Code • Visual Studio  
-- Godot (game dev experience)  
+## Featured projects
 
----
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Steaming Detail](https://github.com/Rerun258/SteamingDetail) | Live website and online booking for a mobile interior-detailing business. I moved it from AWS Amplify to Vercel and Supabase to cut hosting costs. | React, Next.js, Supabase, Vercel |
+| [Receipt Tracker](https://github.com/Rerun258/Receipt-Tracker) | Mobile app that photographs receipts and uses Google Gemini to pull out the store, date, tax, total and line items. Works offline. | .NET MAUI, C#, Gemini API, LiteDB |
+| [Telemetry parser](https://github.com/Rerun258/telemetry-parser) | Parser and validation engine for binary telemetry frames. In progress. | C++ |
+| Pet grooming platform | Multi-semester class project: a .NET MAUI app for a pet grooming service, with Supabase and Square integration. | .NET MAUI, C#, Supabase, Square |
+| [Pong²](https://github.com/Rerun258/Pong-2) | Unfinished team prototype of a multiplayer Pong with arcade modes and power-ups. | Godot, GDScript |
+| [Orbital simulator](https://github.com/Rerun258/Orbital-Simulator) | Dream Chaser orbital simulator from a BYU–Idaho course. | Course project |
 
-## 📱 Current Focus
-- Building production‑ready mobile apps using **.NET MAUI + AWS**  
-- Improving cloud architecture skills  
-- Expanding full‑stack web development capabilities  
-- Creating polished, real‑world software for clients  
+## Tech
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,cpp,python,js,ts,html,css,react,nextjs,tailwind,dotnet,supabase,vercel,aws,git,github,vscode,visualstudio,godot" alt="Tech stack icons" />
+</p>
 
-## 📫 Connect With Me
-- GitHub: *You’re already here*  
-- LinkedIn: *www.linkedin.com/in/mcclain-lindsay*  
+| | |
+| --- | --- |
+| **Languages** | C#, C++, Python, JavaScript, TypeScript, SQL, HTML, CSS |
+| **Web** | React, Next.js (App Router), Tailwind CSS |
+| **Mobile** | .NET MAUI |
+| **Cloud and data** | Supabase, Vercel, AWS (Amplify, S3, Lambda, DynamoDB, API Gateway) |
+| **Tools** | Git, GitHub, GitHub Actions, Visual Studio, VS Code, Godot |
 
+## About me
+
+I'm happiest when I'm taking something from idea to a working, deployed product. Before and alongside my degree I worked as an Amazon delivery driver and driver trainer, a warehouse picker and a Scout camp skills director, so I'm used to deadlines, training other people and keeping things safe and on time. I'm an Eagle Scout, and I like working on cars in my spare time.
+
+## Get in touch
+
+The best way to reach me is by email at [mj.lindsay@live.com](mailto:mj.lindsay@live.com) or on [LinkedIn](https://www.linkedin.com/in/mcclain-lindsay).
