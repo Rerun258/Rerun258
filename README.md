@@ -1,6 +1,6 @@
 # McClain Lindsay
 
-**Software engineer.** B.S. in Software Engineering from BYU–Idaho. I build web apps, mobile apps and systems code, and I'm looking for application and full-stack development roles.
+**Software engineer.** B.S. in Software Engineering from BYU–Idaho. I build web apps, mobile apps and systems code, and I like automating work people shouldn't have to do by hand. I'm looking for application, full-stack and automation roles.
 
 [Portfolio](https://rerun258.github.io/McClainLindsay/) · [LinkedIn](https://www.linkedin.com/in/mcclain-lindsay) · [Email](mailto:mj.lindsay@live.com)
 
@@ -10,13 +10,14 @@
 
 - **Telemetry packet parser** in C++: a validator for binary telemetry frames (sync word, source ID, CRC-16, state-machine parser).
 - **Receipt Tracker**: adding Amazon S3 cloud backup to my .NET MAUI receipt-scanning app.
-- **My portfolio site**: a Next.js and Tailwind site deployed to GitHub Pages with GitHub Actions.
+- **My portfolio site**: a Next.js and Tailwind site that builds and deploys itself to GitHub Pages with GitHub Actions.
+- **Learning**: software design (taking a project from idea to code) and the workflows that keep a development team running, from version control to code review.
 
 ## Featured projects
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [Steaming Detail](https://github.com/Rerun258/SteamingDetail) | Live website and online booking for a mobile interior-detailing business. I moved it from AWS Amplify to Vercel and Supabase to cut hosting costs. | React, Next.js, Supabase, Vercel |
+| [Steaming Detail](https://github.com/Rerun258/SteamingDetail) | Live online-booking website for a mobile interior-detailing business, built as a portfolio project. I moved it from AWS Amplify to Vercel and Supabase to cut hosting costs. | React, Next.js, Supabase, Vercel |
 | [Receipt Tracker](https://github.com/Rerun258/Receipt-Tracker) | Mobile app that photographs receipts and uses Google Gemini to pull out the store, date, tax, total and line items. Works offline. | .NET MAUI, C#, Gemini API, LiteDB |
 | [Telemetry parser](https://github.com/Rerun258/telemetry-parser) | Parser and validation engine for binary telemetry frames. In progress. | C++ |
 | Pet grooming platform | Multi-semester class project: a .NET MAUI app for a pet grooming service, with Supabase and Square integration. | .NET MAUI, C#, Supabase, Square |
@@ -39,7 +40,7 @@
 
 ## About me
 
-I'm happiest when I'm taking something from idea to a working, deployed product. Before and alongside my degree I worked as an Amazon delivery driver and driver trainer, a warehouse picker and a Scout camp skills director, so I'm used to deadlines, training other people and keeping things safe and on time. I'm an Eagle Scout, and I like working on cars in my spare time.
+I'm happiest when I'm taking something from idea to a working, deployed product, and automating the repetitive parts along the way. I've recently been building with React and Next.js, and I've used C#, C++ and Python the most. Before and alongside my degree I worked as an Amazon delivery driver and driver trainer, a warehouse picker and a Scout camp skills director, so I'm used to deadlines, training other people and keeping things safe and on time. I'm an Eagle Scout, and I like working on cars in my spare time.
 
 ## Get in touch
 
